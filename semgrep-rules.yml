@@ -1,0 +1,16 @@
+rules:
+  - id: ssd-sql-string-concat
+    message: Possible SQL injection: untrusted input is concatenated into a SQL query.
+    severity: ERROR
+    languages: [javascript]
+    pattern: db.all(`...${$INPUT}...`, ...)
+  - id: ssd-unsafe-innerhtml
+    message: Untrusted review content is assigned to innerHTML; use textContent or safe templating.
+    severity: ERROR
+    languages: [javascript]
+    pattern: $EL.innerHTML = $VALUE
+  - id: ssd-client-price-trust
+    message: Order total is calculated from client-supplied unitPrice; retrieve price from trusted server-side product data.
+    severity: WARNING
+    languages: [javascript]
+    pattern: Number(unitPrice) * Number(quantity)

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MarketHub | SSD Training Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">MarketHub <span>SSD Training Store</span></div>
+    <div id="account">Not signed in</div>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Shop smarter.</h1>
+      <p>A synthetic e-commerce storefront for the Software Security Design lab.</p>
+    </section>
+    <section class="panel">
+      <h2>Sign in</h2>
+      <div class="form-row"><input id="email" placeholder="Email" value="alice@example.test"><input id="password" placeholder="Password" type="password" value="password123"><button onclick="login()">Sign in</button></div>
+      <p class="hint">Demo accounts are listed in README.md.</p>
+      <button class="secondary" onclick="logout()">Sign out</button>
+    </section>
+    <section class="panel">
+      <h2>Product catalogue</h2>
+      <div class="form-row"><input id="search" placeholder="Search products"><button onclick="loadProducts()">Search</button><button class="secondary" onclick="loadProducts(true)">Show all</button></div>
+      <div id="products" class="products"></div>
+    </section>
+    <section class="panel">
+      <h2>Order lookup</h2>
+      <div class="form-row"><input id="orderId" placeholder="Order ID (try 1001 or 1002)"><button onclick="lookupOrder()">Lookup order</button><button class="secondary" onclick="myOrders()">My orders</button></div>
+      <pre id="orderOutput">Sign in to view orders.</pre>
+    </section>
+    <section class="panel">
+      <h2>Review a product</h2>
+      <div class="form-row"><input id="reviewProduct" placeholder="Product ID" value="1"><input id="reviewText" placeholder="Write a review"><button onclick="submitReview()">Submit review</button></div>
+      <div id="reviews"></div>
+    </section>
+    <section class="panel">
+      <h2>Admin summary</h2>
+      <button onclick="adminSummary()">Load administrative summary</button>
+      <pre id="adminOutput">Sign in first.</pre>
+    </section>
+    <footer>Local synthetic training environment · Simulated checkout only · No real payment processing</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
